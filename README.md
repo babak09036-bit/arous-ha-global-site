@@ -6,6 +6,11 @@ Bespoke crystal-glass marketing site for **Arousha Global**: commodity trading f
 - **English (LTR):** [`index.html`](index.html)
 - **Persian (RTL):** [`fa.html`](fa.html)
 
+## Live
+
+- English: <https://babak09036-bit.github.io/arous-ha-global-site/>
+- Persian (RTL): <https://babak09036-bit.github.io/arous-ha-global-site/fa.html>
+
 Static HTML + CSS + JavaScript with GSAP 3.12.5 and ScrollTrigger vendored locally — no build step,
 no CDN, no framework. Fonts: Cinzel, Montserrat, Vazirmatn.
 
