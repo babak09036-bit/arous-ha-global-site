@@ -4919,3 +4919,116 @@ html.lang-fa .contact-rows__k {
     height: 240px;
   }
 }
+
+
+/* ==========================================================================
+   Standards & documents — certificate wall
+   ========================================================================== */
+
+.cert-wall {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  border-top: 1px dashed var(--ring);
+  border-bottom: 1px dashed var(--ring);
+}
+
+.cert-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 30px 22px 32px;
+  border-inline-start: 1px solid var(--ring);
+  transition: background 0.35s var(--ease), padding 0.35s var(--ease);
+}
+
+.cert-item:first-child {
+  border-inline-start: 0;
+}
+
+.cert-item:hover {
+  background: var(--gold-3);
+}
+
+.cert-item::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  bottom: -1px;
+  height: 2px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  transition: transform 0.4s var(--ease);
+}
+
+html[dir='rtl'] .cert-item::after {
+  transform-origin: 100% 50%;
+}
+
+.cert-item:hover::after {
+  transform: scaleX(1);
+}
+
+.cert-item__icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(140deg, #d8b678, #a97f2f);
+  color: #20180a;
+}
+
+.cert-item__icon .ico {
+  width: 20px;
+  height: 20px;
+}
+
+.cert-item__name {
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+}
+
+html.lang-fa .cert-item__name {
+  font-family: var(--font-body);
+  font-size: 15.5px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.cert-item__note {
+  font-size: 12.5px;
+  line-height: 1.7;
+  color: var(--ink-3);
+}
+
+@media (max-width: 1080px) {
+  .cert-wall {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .cert-item:nth-child(4) {
+    border-inline-start: 0;
+  }
+  .cert-item:nth-child(n + 4) {
+    border-top: 1px dashed var(--ring);
+  }
+}
+
+@media (max-width: 720px) {
+  .cert-wall {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .cert-item {
+    padding: 22px 16px 24px;
+  }
+  .cert-item:nth-child(odd) {
+    border-inline-start: 0;
+  }
+  .cert-item:nth-child(n + 3) {
+    border-top: 1px dashed var(--ring);
+  }
+}
