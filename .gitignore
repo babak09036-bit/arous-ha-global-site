@@ -1,0 +1,7 @@
+# Design exports (large, not part of the published site)
+preview.html
+previews/
+
+# OS / editor noise
+Thumbs.db
+.DS_Store
