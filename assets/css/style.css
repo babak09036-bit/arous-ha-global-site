@@ -4583,3 +4583,167 @@ html.lang-fa .manifest__title {
   line-height: 1.85;
   font-size: 20px;
 }
+
+
+/* ==========================================================================
+   Buyer feedback — video wall
+   ========================================================================== */
+
+.video-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 0.85fr);
+  gap: 22px;
+}
+
+.video-card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 20px;
+  border: 1px solid var(--ring);
+  background: #0d0c0a;
+  min-height: 340px;
+  color: #fff;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease), border-color 0.35s var(--ease);
+}
+
+.video-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--ring-strong);
+  box-shadow: 0 30px 60px -34px rgba(0, 0, 0, 0.7);
+}
+
+.video-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.2s var(--ease);
+}
+
+.video-card:hover img {
+  transform: scale(1.06);
+}
+
+.video-card__veil {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(10, 9, 7, 0.1) 0%, rgba(10, 9, 7, 0.55) 55%, rgba(10, 9, 7, 0.92) 100%);
+}
+
+.video-card__play {
+  position: absolute;
+  top: 50%;
+  inset-inline-start: 50%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: rgba(246, 240, 227, 0.94);
+  color: #14110c;
+  transition: transform 0.4s var(--ease), background 0.4s var(--ease);
+}
+
+html[dir='rtl'] .video-card__play {
+  transform: translate(50%, -50%);
+}
+
+.video-card__play svg {
+  width: 26px;
+  height: 26px;
+  margin-inline-start: 3px;
+}
+
+.video-card:hover .video-card__play {
+  transform: translate(-50%, -50%) scale(1.1);
+  background: var(--gold-2);
+}
+
+html[dir='rtl'] .video-card:hover .video-card__play {
+  transform: translate(50%, -50%) scale(1.1);
+}
+
+.video-card__body {
+  position: absolute;
+  inset-inline: 26px;
+  bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.video-card__kicker {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold-2);
+}
+
+html.lang-fa .video-card__kicker {
+  letter-spacing: 0;
+  font-size: 11.5px;
+}
+
+.video-card__title {
+  font-family: var(--font-display);
+  font-size: clamp(20px, 2vw, 28px);
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+html.lang-fa .video-card__title {
+  font-family: 'Amiri', 'Estedad', Tahoma, sans-serif;
+  font-size: clamp(20px, 2vw, 26px);
+  line-height: 1.6;
+}
+
+.video-card__meta {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.video-card__cta {
+  position: absolute;
+  top: 20px;
+  inset-inline-end: 20px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(10, 9, 7, 0.35);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #fff;
+  backdrop-filter: blur(4px);
+  transition: background 0.3s var(--ease), border-color 0.3s var(--ease), color 0.3s var(--ease);
+}
+
+html.lang-fa .video-card__cta {
+  letter-spacing: 0;
+  font-size: 12px;
+}
+
+.video-card:hover .video-card__cta {
+  background: var(--gold-2);
+  border-color: var(--gold-2);
+  color: #191307;
+}
+
+.video-card--phone {
+  border-radius: 28px;
+}
+
+@media (max-width: 900px) {
+  .video-grid {
+    grid-template-columns: 1fr;
+  }
+  .video-card {
+    min-height: 260px;
+  }
+}
