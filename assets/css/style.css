@@ -4523,3 +4523,63 @@ html[data-theme='dark'] .product__cta .btn:hover {
 .filters--sub .chip {
   background: var(--card);
 }
+
+
+/* ------------------------------------------------- Persian calligraphic display --- */
+
+html.lang-fa .hero__title,
+html.lang-fa .section-title,
+html.lang-fa .page-hero .section-title,
+html.lang-fa .manifest__title,
+html.lang-fa .why-row__title,
+html.lang-fa .cat-card__title,
+html.lang-fa .product__title,
+html.lang-fa .prow__title,
+html.lang-fa .num-card__title,
+html.lang-fa .faq__q,
+html.lang-fa .panel__title,
+html.lang-fa .mmenu__link,
+html.lang-fa .footer__col h4 {
+  font-family: 'Amiri', 'Estedad', Tahoma, sans-serif;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+html.lang-fa .hero__title {
+  font-size: clamp(30px, 3.6vw, 54px);
+  line-height: 1.6;
+}
+
+html.lang-fa .section-title {
+  font-size: clamp(24px, 2.5vw, 38px);
+  line-height: 1.55;
+}
+
+html.lang-fa .page-hero .section-title {
+  line-height: 1.9;
+}
+
+html.lang-fa .why-row__title {
+  line-height: 1.9;
+  font-size: clamp(22px, 2vw, 28px);
+}
+
+html.lang-fa .cat-card__title,
+html.lang-fa .product__title {
+  line-height: 1.8;
+}
+
+html.lang-fa .prow__title {
+  line-height: 1.85;
+}
+
+html.lang-fa .faq__q {
+  line-height: 1.9;
+  font-size: 18px;
+  padding: 26px 2px;
+}
+
+html.lang-fa .manifest__title {
+  line-height: 1.85;
+  font-size: 20px;
+}
