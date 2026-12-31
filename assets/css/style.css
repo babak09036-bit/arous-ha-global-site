@@ -1,3 +1,40 @@
+/* ------------------------------------------------------------ Persian font --- */
+@font-face {
+  font-family: 'Estedad';
+  src: url('../fonts/Estedad-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Estedad';
+  src: url('../fonts/Estedad-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Estedad';
+  src: url('../fonts/Estedad-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Estedad';
+  src: url('../fonts/Estedad-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Estedad';
+  src: url('../fonts/Estedad-ExtraBold.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* ==========================================================================
    Arousha Global — editorial theme
    Warm white · champagne gold · thin rules · light motion (transform only)
@@ -54,8 +91,8 @@ html[data-theme='dark'] {
 }
 
 html.lang-fa {
-  --font-display: 'Vazirmatn', 'Tahoma', sans-serif;
-  --font-body: 'Vazirmatn', 'Tahoma', sans-serif;
+  --font-display: 'Estedad', 'Vazirmatn', Tahoma, sans-serif;
+  --font-body: 'Estedad', 'Vazirmatn', Tahoma, sans-serif;
 }
 
 *,
@@ -2395,7 +2432,7 @@ html.lang-fa .legal summary {
   line-height: 2;
   direction: rtl;
   text-align: right;
-  font-family: 'Vazirmatn', Tahoma, sans-serif;
+  font-family: 'Estedad', 'Vazirmatn', Tahoma, sans-serif;
 }
 
 /* --------------------------------------------------------------- motion --- */
